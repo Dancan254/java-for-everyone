@@ -2,6 +2,8 @@
 
 This section covers the foundational concepts every Java program is built on. Work through the topics in order — each one builds on the previous.
 
+> **New to programming?** Do [Your First Java Program](hello/hello-world.md) first. It covers installing Java and running your first program.
+
 ## Learning Objectives
 
 By the end of this section, you should be able to:
