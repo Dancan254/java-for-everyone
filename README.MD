@@ -1,10 +1,15 @@
-[![Java for Everyone. Start with nothing. Finish ready for Spring Boot. Free and open source, by @your_javaguy.](docs/images/banner.png)](src/introduction/hello/hello-world.md)
+[![Java for Everyone. Start with nothing. Finish ready for Spring Boot. Free and open source.](docs/images/banner.png)](src/introduction/hello/hello-world.md)
 
-**A free Java course you can finish at your own pace.** Clear guides, code you can run, and exercises to test yourself. You need a computer and some curiosity, and no experience.
+<div align="center">
+
+**A free Java course you can finish at your own pace.**<br>
+Clear guides, code you can run, and exercises to test yourself. No experience needed.
 
 ### [Start here: write your first Java program →](src/introduction/hello/hello-world.md)
 
-Already know the basics? Jump to [Object-Oriented Programming](#2-think-in-objects), [Streams](src/streams/streams.md) or the [projects](#5-build-real-things).
+[The path](#the-path) · [Set up](#set-up) · [Curriculum](#the-curriculum) · [Projects](#stage-5) · [Contributing](#contributing)
+
+</div>
 
 ## The path
 
@@ -34,7 +39,9 @@ Only the JDBC topic needs an extra library, the H2 database. It's already listed
 
 ## The curriculum
 
-### 1. Speak the language
+New to Java? Go in order. Already know the basics? Jump to [objects](#stage-2), [streams](src/streams/streams.md) or the [projects](#stage-5).
+
+<h3 id="stage-1"><img src="docs/images/stage-1.png" alt="1. Speak the language (5 topics)" width="100%"></h3>
 
 | # | Topic | You’ll learn | Practice |
 |---|-------|--------------|----------|
@@ -46,7 +53,7 @@ Only the JDBC topic needs an extra library, the H2 database. It's already listed
 
 Extra reading: [the `var` keyword](src/introduction/var.md) · [strings in depth](src/introduction/strings/strings-deep-dive.md)
 
-### 2. Think in objects
+<h3 id="stage-2"><img src="docs/images/stage-2.png" alt="2. Think in objects (9 topics)" width="100%"></h3>
 
 | # | Topic | You’ll learn |
 |---|-------|--------------|
@@ -64,7 +71,7 @@ Practice for this whole stage: [Exercises](src/oop/exercise.md) · [Solutions](s
 
 Extra reading: [`equals()` and `hashCode()`](src/oop/equals-hashcode.md) · [`toString()`](src/oop/tostring.md) · [immutability](src/oop/immutability.md)
 
-### 3. Use the toolbox
+<h3 id="stage-3"><img src="docs/images/stage-3.png" alt="3. Use the toolbox (11 topics)" width="100%"></h3>
 
 | # | Topic | You’ll learn | Practice |
 |---|-------|--------------|----------|
@@ -80,7 +87,7 @@ Extra reading: [`equals()` and `hashCode()`](src/oop/equals-hashcode.md) · [`to
 | 24 | **[Date and Time](src/datetime/datetime.md)** | `LocalDate`, `Duration`, formatting | [Exercises](src/datetime/exercise.md) · [Solutions](src/datetime/solutions/) |
 | 25 | **[Files and I/O](src/io/io.md)** | Reading, writing, try-with-resources | [Exercises](src/io/exercise.md) · [Solutions](src/io/solutions/) |
 
-### 4. Reach the outside world
+<h3 id="stage-4"><img src="docs/images/stage-4.png" alt="4. Reach the outside world (2 topics)" width="100%"></h3>
 
 | # | Topic | You’ll learn | Practice |
 |---|-------|--------------|----------|
@@ -89,7 +96,7 @@ Extra reading: [`equals()` and `hashCode()`](src/oop/equals-hashcode.md) · [`to
 
 Extra reading: [Maven and Gradle](src/tooling/build-tools.md)
 
-### 5. Build real things
+<h3 id="stage-5"><img src="docs/images/stage-5.png" alt="5. Build real things (13 projects)" width="100%"></h3>
 
 ![Three example programs that grow in size: a quiz game, a library system and a job board, each running in a terminal.](docs/images/projects.png)
 
