@@ -1,267 +1,140 @@
-# Java for Everyone
+[![Java for Everyone. Start with nothing. Finish ready for Spring Boot. Free and open source.](docs/images/banner.png)](src/introduction/hello/hello-world.md)
 
-## Overview
+<div align="center">
 
-**Java for Everyone** is an open-source educational resource designed to guide learners through Java programming from the ground up. The repository is organized as a self-contained curriculum — each topic builds on the previous one, so you can work through it sequentially and develop a solid, layered understanding of the language.
+**A free Java course you can finish at your own pace.**<br>
+Clear guides, code you can run, and exercises to test yourself. No experience needed.
 
-The content covers core Java syntax, object-oriented design, the standard library, and modern Java features (Java 16+). Each topic folder contains a markdown guide, code samples, and practice exercises.
+### [Start here: write your first Java program →](src/introduction/hello/hello-world.md)
 
----
+[The path](#the-path) · [Set up](#set-up) · [Curriculum](#the-curriculum) · [Projects](#stage-5) · [Contributing](#contributing)
 
-## Getting Started
+</div>
 
-### Prerequisites
+## The path
 
-- Java 21 or later (download from [Oracle](https://www.oracle.com/java/technologies/downloads/))
-- An IDE such as [IntelliJ IDEA](https://www.jetbrains.com/idea/) (Community Edition is free)
+![The path has five stages. One, speak the language. Two, think in objects. Three, use the toolbox. Four, reach the outside world. Five, build real things. Then you're ready for Spring Boot.](docs/images/roadmap.png)
 
-### Clone the Repository
+## How each topic works
 
-```bash
-git clone https://github.com/Dancan254/java-for-everyone.git
-```
+![Read the guide, run the demo, try the exercises, then check the solutions.](docs/images/how-a-topic-works.png)
 
-### Open in IntelliJ IDEA
+Do the exercises before you open the solutions. Getting stuck for a while is where most of the learning happens.
 
-1. Launch IntelliJ IDEA.
-2. Select **File > Open** and navigate to the cloned repository folder.
-3. IntelliJ will detect the project structure automatically.
+**Track your progress:** fork this repo, then tick off topics in your own copy of [PROGRESS.md](PROGRESS.md).
 
-### Run Code Samples
+## Set up
 
-- Navigate to any topic folder under `src/`.
-- Open a `.java` file and click the green **Run** arrow next to the `main` method.
+1. Install **Java 21 or later** and [IntelliJ IDEA](https://www.jetbrains.com/idea/download/). The [first lesson](src/introduction/hello/hello-world.md) walks you through it.
+2. Get the code:
 
-No build tool (Maven/Gradle) is required for running the code samples. All `.java` files are standalone.
+   ```bash
+   git clone https://github.com/Dancan254/java-for-everyone.git
+   ```
 
----
+3. In IntelliJ, choose **File > Open** and pick the folder.
+4. Open any `.java` file with a `main` method and click the green arrow.
 
-## Curriculum
+Only the JDBC topic needs an extra library, the H2 database. It's already listed in `pom.xml`, so IntelliJ can download it for you.
 
-Work through the topics in the order listed below. Each entry links to the markdown guide for that topic.
+## The curriculum
 
-### Core Language
+New to Java? Go in order. Already know the basics? Jump to [objects](#stage-2), [streams](src/streams/streams.md) or the [projects](#stage-5).
 
-| # | Topic | Guide | Key Concepts |
-|---|-------|-------|--------------|
-| 1 | Introduction | [GUIDE.MD](src/introduction/GUIDE.MD) | Data types, variables, operators, type casting, Scanner, Strings |
-| 2 | Conditionals | [Conditionals.MD](src/conditionals/Conditionals.MD) | if/else, switch, ternary operator, boolean expressions |
-| 3 | Loops | [Loops.md](src/loops/Loops.md) | for, while, do-while, break, continue, nested loops |
-| 4 | Methods | [methods.md](src/methods/methods.md) | Method syntax, overloading, recursion, access modifiers, scope |
-| 5 | Arrays | [Arrays.md](src/arrays/Arrays.md) | One-dimensional and multi-dimensional arrays, sorting, copying |
+<h3 id="stage-1"><img src="docs/images/stage-1.png" alt="1. Speak the language (5 topics)" width="100%"></h3>
 
-### Object-Oriented Programming
+| # | Topic | You’ll learn | Practice |
+|---|-------|--------------|----------|
+| 1 | **[Introduction](src/introduction/GUIDE.MD)** | Variables, data types, operators, user input, strings | [Exercises](src/introduction/exercise.md) · [Solutions](src/introduction/solutions/) |
+| 2 | **[Conditionals](src/conditionals/Conditionals.MD)** | `if`/`else`, `switch`, the ternary operator | [Exercises](src/conditionals/exercise.md) · [Solutions](src/conditionals/solutions/) |
+| 3 | **[Loops](src/loops/Loops.md)** | `for`, `while`, `do-while`, `break`, `continue` | [Exercises](src/loops/exercise.md) · [Solutions](src/loops/solutions/) |
+| 4 | **[Methods](src/methods/methods.md)** | Parameters, return values, overloading, recursion | [Exercises](src/methods/exercise.md) · [Solutions](src/methods/solutions/) |
+| 5 | **[Arrays](src/arrays/Arrays.md)** | One and two dimensions, sorting, copying | [Exercises](src/arrays/exercise.md) · [Solutions](src/arrays/solutions/) |
 
-| # | Topic | Guide | Key Concepts |
-|---|-------|-------|--------------|
-| 6 | OOP Fundamentals | [oop.md](src/oop/oop.md) | Classes, objects, constructors, fields, static vs instance |
-| 7 | Encapsulation | [encapsulation.md](src/oop/encapsulation.md) | Access modifiers, getters/setters, information hiding |
-| 8 | Inheritance | [inheritance.md](src/oop/inheritance.md) | extends, super, method overriding, constructor chaining |
-| 9 | Polymorphism | [polymorphism.md](src/oop/polymorphism.md) | Compile-time and runtime polymorphism, method overriding |
-| 10 | Abstraction | [abstraction.md](src/oop/abstraction.md) | Abstract classes, design with abstraction |
-| 11 | Interfaces | [interfaces.md](src/oop/interfaces.md) | Interface contracts, default methods, functional interfaces |
-| 12 | Upcasting & Downcasting | [downcasting.md](src/oop/downcasting.md) | Type casting, instanceof, pattern matching (Java 16+) |
-| 13 | Records | [records.md](src/oop/records.md) | Immutable data classes, compact constructors (Java 16+) |
-| 14 | Sealed Classes | [sealed.md](src/oop/sealed.md) | Sealed hierarchies, pattern matching in switch (Java 21) |
+Extra reading: [the `var` keyword](src/introduction/var.md) · [strings in depth](src/introduction/strings/strings-deep-dive.md)
 
-### OOP Deep Dives
+<h3 id="stage-2"><img src="docs/images/stage-2.png" alt="2. Think in objects (9 topics)" width="100%"></h3>
 
-| Topic | Guide | Key Concepts |
-|-------|-------|--------------|
-| equals() and hashCode() | [equals-hashcode.md](src/oop/equals-hashcode.md) | Contract, Objects.hash(), HashMap correctness |
-| toString() | [tostring.md](src/oop/tostring.md) | Override guidelines, String.format, circular reference danger |
-| Immutability | [immutability.md](src/oop/immutability.md) | Defensive copying, List.copyOf(), Records as value types |
+| # | Topic | You’ll learn |
+|---|-------|--------------|
+| 6 | **[OOP Fundamentals](src/oop/oop.md)** | Classes, objects, constructors, static vs instance |
+| 7 | **[Encapsulation](src/oop/encapsulation.md)** | Access modifiers, getters and setters |
+| 8 | **[Inheritance](src/oop/inheritance.md)** | `extends`, `super`, overriding |
+| 9 | **[Polymorphism](src/oop/polymorphism.md)** | Compile-time and runtime polymorphism |
+| 10 | **[Abstraction](src/oop/abstraction.md)** | Abstract classes and when to use them |
+| 11 | **[Interfaces](src/oop/interfaces.md)** | Contracts, default methods, functional interfaces |
+| 12 | **[Upcasting and Downcasting](src/oop/downcasting.md)** | Casting, `instanceof`, pattern matching |
+| 13 | **[Records](src/oop/records.md)** | Immutable data classes, compact constructors |
+| 14 | **[Sealed Classes](src/oop/sealed.md)** | Closed hierarchies, pattern matching in `switch` |
 
-### Standard Library and Modern Java
+Practice for this whole stage: [Exercises](src/oop/exercise.md) · [Solutions](src/oop/solutions/)
 
-| # | Topic | Guide | Key Concepts |
-|---|-------|-------|--------------|
-| 15 | Exception Handling | [exceptions.md](src/exceptions/exceptions.md) | try/catch/finally, checked vs unchecked, custom exceptions |
-| 16 | Enums | [enums.md](src/enums/enums.md) | Enum fields and methods, EnumSet, EnumMap, singleton pattern |
-| 17 | Collections Framework | [collections.md](src/collections/collections.md) | List, Set, Map, Queue implementations and trade-offs |
-| 18 | Comparator and Comparable | [comparator.md](src/collections/comparator.md) | Natural ordering, Comparator factory methods, TreeSet/TreeMap |
-| 19 | Iterators | [iterators.md](src/collections/iterators.md) | Iterator protocol, Iterable, safe removal, custom iterables |
-| 20 | Generics | [generics.md](src/generics/generics.md) | Generic classes/methods, bounded types, wildcards, type erasure |
-| 21 | Lambdas | [lambdas.md](src/lambdas/lambdas.md) | Lambda syntax, functional interfaces, method references |
-| 22 | Streams | [streams.md](src/streams/streams.md) | Stream pipeline, intermediate/terminal operations, collectors |
-| 23 | Optional | [optional.md](src/optional/optional.md) | Optional creation, retrieval, transformation, chaining |
-| 24 | Date and Time | [datetime.md](src/datetime/datetime.md) | LocalDate/Time/DateTime, DateTimeFormatter, Period, Duration, Instant |
-| 25 | I/O and File Handling | [io.md](src/io/io.md) | Path, Files, BufferedReader/Writer, try-with-resources |
+Extra reading: [`equals()` and `hashCode()`](src/oop/equals-hashcode.md) · [`toString()`](src/oop/tostring.md) · [immutability](src/oop/immutability.md)
 
-### Introduction Supplements
+<h3 id="stage-3"><img src="docs/images/stage-3.png" alt="3. Use the toolbox (11 topics)" width="100%"></h3>
 
-| Topic | Guide | Key Concepts |
-|-------|-------|--------------|
-| The var Keyword | [var.md](src/introduction/var.md) | Local type inference, where var works, readability guidelines |
-| Strings: Deep Dive | [strings-deep-dive.md](src/introduction/strings-deep-dive.md) | String pool, StringBuilder, format specifiers, text blocks, regex |
+| # | Topic | You’ll learn | Practice |
+|---|-------|--------------|----------|
+| 15 | **[Exception Handling](src/exceptions/exceptions.md)** | `try`/`catch`, checked vs unchecked, custom exceptions | [Exercises](src/exceptions/exercise.md) · [Solutions](src/exceptions/solutions/) |
+| 16 | **[Enums](src/enums/enums.md)** | Fields and methods, `EnumSet`, `EnumMap` | [Exercises](src/enums/exercise.md) · [Solutions](src/enums/solutions/) |
+| 17 | **[Collections](src/collections/collections.md)** | `List`, `Set`, `Map`, `Queue`, and how to choose | [Exercises](src/collections/exercise.md) · [Solutions](src/collections/solutions/) |
+| 18 | **[Comparator and Comparable](src/collections/comparator.md)** | Natural ordering, custom sorting | [Help write some](#contributing) |
+| 19 | **[Iterators](src/collections/iterators.md)** | Safe removal, custom iterables | [Help write some](#contributing) |
+| 20 | **[Generics](src/generics/generics.md)** | Bounded types, wildcards, type erasure | [Exercises](src/generics/exercise.md) · [Solutions](src/generics/solutions/) |
+| 21 | **[Lambdas](src/lambdas/lambdas.md)** | Functional interfaces, method references | [Exercises](src/lambdas/exercise.md) · [Solutions](src/lambdas/solutions/) |
+| 22 | **[Streams](src/streams/streams.md)** | Pipelines, collectors, grouping | [Exercises](src/streams/exercise.md) · [Solutions](src/streams/solutions/) |
+| 23 | **[Optional](src/optional/optional.md)** | Handling missing values without `null` | [Exercises](src/optional/exercise.md) · [Solutions](src/optional/solutions/) |
+| 24 | **[Date and Time](src/datetime/datetime.md)** | `LocalDate`, `Duration`, formatting | [Exercises](src/datetime/exercise.md) · [Solutions](src/datetime/solutions/) |
+| 25 | **[Files and I/O](src/io/io.md)** | Reading, writing, try-with-resources | [Exercises](src/io/exercise.md) · [Solutions](src/io/solutions/) |
 
-### Networking
+<h3 id="stage-4"><img src="docs/images/stage-4.png" alt="4. Reach the outside world (2 topics)" width="100%"></h3>
 
-| # | Topic | Guide | Key Concepts |
-|---|-------|-------|--------------|
-| 26 | Networking | [networking.md](src/networking/networking.md) · [exercises](src/networking/exercise.md) | InetAddress, TCP sockets, ServerSocket, UDP datagrams, HttpClient, timeouts |
+| # | Topic | You’ll learn | Practice |
+|---|-------|--------------|----------|
+| 26 | **[Networking](src/networking/networking.md)** | TCP, UDP, `HttpClient`, timeouts | [Exercises](src/networking/exercise.md) |
+| 27 | **[JDBC](src/jdbc/jdbc.md)** | SQL from Java, transactions, the DAO pattern | [Exercises](src/jdbc/exercise.md) |
 
-### Database
+Extra reading: [Maven and Gradle](src/tooling/build-tools.md)
 
-| # | Topic | Guide | Key Concepts |
-|---|-------|-------|--------------|
-| 27 | JDBC | [jdbc.md](src/jdbc/jdbc.md) · [exercises](src/jdbc/exercise.md) | DriverManager, PreparedStatement, ResultSet, transactions, DAO pattern, connection pooling |
+<h3 id="stage-5"><img src="docs/images/stage-5.png" alt="5. Build real things (13 projects)" width="100%"></h3>
 
-### Tooling
+![Three example programs that grow in size: a quiz game, a library system and a job board, each running in a terminal.](docs/images/projects.png)
 
-| Topic | Guide | Key Concepts |
-|-------|-------|--------------|
-| Build Tools | [build-tools.md](src/tooling/build-tools.md) | Maven, Gradle, pom.xml, build.gradle.kts, dependency management |
+| | Build these | When |
+|---|-------------|------|
+| **[Mini projects](src/projects.md)** | Quiz game, grade manager, bank accounts, shape calculator, animal simulator, library system, contact book | After stage 2 |
+| **[Capstones](src/capstone-projects.md)** | Task manager, student enrolment, expense tracker, inventory system, chat server, job board | After stage 4 |
 
----
-
-## Practice Exercises
-
-Every topic has a dedicated exercise file with progressively challenging problems, mini-projects, and a common-mistakes section. Solutions are in the `solutions/` subfolder of each topic.
-
-### Core Language
-
-| Topic | Exercises | Solutions |
-|-------|-----------|-----------|
-| Introduction | [src/introduction/exercise.md](src/introduction/exercise.md) | [src/introduction/solutions/](src/introduction/solutions/) |
-| Conditionals | [src/conditionals/exercise.md](src/conditionals/exercise.md) | [src/conditionals/solutions/](src/conditionals/solutions/) |
-| Loops | [src/loops/exercise.md](src/loops/exercise.md) | [src/loops/solutions/](src/loops/solutions/) |
-| Methods | [src/methods/exercise.md](src/methods/exercise.md) | [src/methods/solutions/](src/methods/solutions/) |
-| Arrays | [src/arrays/exercise.md](src/arrays/exercise.md) | [src/arrays/solutions/](src/arrays/solutions/) |
-
-### Object-Oriented Programming
-
-| Topic | Exercises | Solutions |
-|-------|-----------|-----------|
-| OOP | [src/oop/exercise.md](src/oop/exercise.md) | [src/oop/solutions/](src/oop/solutions/) |
-
-### Standard Library and Modern Java
-
-| Topic | Exercises | Solutions |
-|-------|-----------|-----------|
-| Exception Handling | [src/exceptions/exercise.md](src/exceptions/exercise.md) | [src/exceptions/solutions/](src/exceptions/solutions/) |
-| Enums | [src/enums/exercise.md](src/enums/exercise.md) | [src/enums/solutions/](src/enums/solutions/) |
-| Collections | [src/collections/exercise.md](src/collections/exercise.md) | [src/collections/solutions/](src/collections/solutions/) |
-| Generics | [src/generics/exercise.md](src/generics/exercise.md) | [src/generics/solutions/](src/generics/solutions/) |
-| Lambdas | [src/lambdas/exercise.md](src/lambdas/exercise.md) | [src/lambdas/solutions/](src/lambdas/solutions/) |
-| Streams | [src/streams/exercise.md](src/streams/exercise.md) | [src/streams/solutions/](src/streams/solutions/) |
-| Optional | [src/optional/exercise.md](src/optional/exercise.md) | [src/optional/solutions/](src/optional/solutions/) |
-| Date and Time | [src/datetime/exercise.md](src/datetime/exercise.md) | [src/datetime/solutions/](src/datetime/solutions/) |
-| I/O and File Handling | [src/io/exercise.md](src/io/exercise.md) | [src/io/solutions/](src/io/solutions/) |
-| Networking | [src/networking/exercise.md](src/networking/exercise.md) | [src/networking/solutions/](src/networking/solutions/) |
-
----
-
-## Mini Projects
-
-After completing the core curriculum, apply your skills through the guided mini projects described in [src/projects.md](src/projects.md). Projects range from a console quiz game to a fully functional contact book using records.
-
-## Capstone Projects
-
-Once you are comfortable with the mini projects and have covered JDBC, work through the capstone projects in [src/capstone-projects.md](src/capstone-projects.md). These are full applications — persistent, multi-layered, and closer to what production Java code looks like. Complete them before starting Spring Boot.
-
----
-
-## Repository Structure
-
-```
-java-for-everyone/
-├── src/
-│   ├── introduction/       GUIDE.MD (index), datatypes.md, variables.md,
-│   │                       operators.md, casting.md, scanner.md, strings.md,
-│   │                       var.md, strings-deep-dive.md,
-│   │                       exercise.md, solutions/, *.java
-│   ├── conditionals/       Conditionals.MD, exercise.md, solutions/, *.java
-│   ├── loops/              Loops.md, exercise.md, solutions/
-│   ├── methods/            methods.md, exercise.md, *.java
-│   ├── arrays/             Arrays.md, exercise.md, solutions/
-│   ├── oop/                oop.md, encapsulation.md, inheritance.md,
-│   │                       polymorphism.md, abstraction.md, interfaces.md,
-│   │                       downcasting.md, records.md, sealed.md,
-│   │                       equals-hashcode.md, tostring.md, immutability.md,
-│   │                       exercise.md, *.java
-│   ├── exceptions/         exceptions.md, *.java
-│   ├── enums/              enums.md, *.java
-│   ├── collections/        collections.md, comparator.md, iterators.md,
-│   │                       exercise.md, Student.java, solutions/
-│   ├── generics/           generics.md, GenericsDemo.java
-│   ├── lambdas/            lambdas.md, LambdasDemo.java
-│   ├── streams/            streams.md, StreamsDemo.java
-│   ├── optional/           optional.md, OptionalDemo.java
-│   ├── datetime/           datetime.md, DateTimeDemo.java
-│   ├── io/                 io.md, FileReadingDemo.java, FileWritingDemo.java
-│   ├── networking/         networking.md, TcpEchoServer.java, TcpEchoClient.java,
-│   │                       HttpClientDemo.java, exercise.md, solutions/
-│   ├── jdbc/               jdbc.md, DAO examples
-│   ├── tooling/            build-tools.md
-│   ├── bank/               bank mini project files
-│   ├── projects.md         mini project descriptions (OOP-focused)
-│   └── capstone-projects.md  full application projects (before Spring Boot)
-└── README.MD
-```
-
----
-
-## Additional Learning Resources
-
-The guides in this repository are designed to be self-contained, but pairing them with video instruction and structured courses will accelerate your understanding. The resources below are well-regarded and cover Java from beginner through professional level.
-
-### YouTube
-
-| Channel | Resource | Notes |
-|---------|----------|-------|
-| Amigoscode | [Java Roadmap](https://youtu.be/na3gWTOBJEE?si=19PXELtp36Nt5N9f) | A clear, opinionated learning path for Java developers |
-| Telusko | [Java Full Course](https://youtu.be/q6z_UCBM5Ek?si=qhuSzL4lsIDP9Yb6) | Comprehensive beginner-to-intermediate walkthrough |
-
-### Communities and Academies
-
-| Platform | Resource | Notes |
-|----------|----------|-------|
-| Amigoscode | [Amigoscode Academy](https://www.skool.com/amigoscode-academy) | Structured learning community with courses, Q&A, and mentorship |
-
-### Paid Courses
-
-| Platform | Course | Instructor | Notes |
-|----------|--------|------------|-------|
-| Udemy | [Java Masterclass](https://www.udemy.com/course/java-the-complete-java-developer-course/) | Tim Buchalka | One of the most comprehensive Java courses available; covers Java 17+ |
-
----
+Finish a capstone and you’re ready to start Spring Boot.
 
 ## Contributing
 
-Contributions are welcome. To contribute:
+Found a mistake, or a sentence that confused you? [Open an issue](https://github.com/Dancan254/java-for-everyone/issues). If it confused you, it will confuse someone else.
 
-1. Fork the repository.
-2. Create a new branch:
+These would help most right now:
 
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
+- Solutions for the [Networking](src/networking/exercise.md) and [JDBC](src/jdbc/exercise.md) exercises
+- Beginner exercises for `ArrayList`, `HashMap` and `HashSet`, plus sorting and iterators
+- Fixes and clearer explanations in any guide
 
-3. Commit your changes:
+To send a change, fork the repo, create a branch and open a pull request.
 
-   ```bash
-   git commit -m "Add: description of your change"
-   ```
+## Who made this
 
-4. Push to your fork and open a pull request.
+I’m **Ian Dancan**, a backend engineer in Nairobi and co-founder of the Kenya Java User Group. I’ve taught Java since 2023.
 
-Areas where contributions are especially valuable:
+[X](https://x.com/your_javaguy) · [LinkedIn](https://www.linkedin.com/in/ian-dancan/) · [Substack](https://substack.com/@yourjavaguy)
 
-- Additional code samples and worked examples
-- Practice exercises with solutions
-- Corrections or clarifications in the markdown guides
+<details>
+<summary>Prefer to learn by video too?</summary>
 
----
+- [Java Roadmap](https://youtu.be/na3gWTOBJEE), Amigoscode
+- [Java Full Course](https://youtu.be/q6z_UCBM5Ek), Telusko
+- [Amigoscode Academy](https://www.skool.com/amigoscode-academy), a learning community
+- [Java Masterclass](https://www.udemy.com/course/java-the-complete-java-developer-course/), Tim Buchalka (paid)
 
-## License
+</details>
 
-This project is licensed under the [MIT License](LICENSE).
+If this helped you, star the repo so the next beginner can find it.
 
----
-
-## Contact
-
-- **LinkedIn:** [Ian Dancan](https://www.linkedin.com/in/ian-dancan/)
-- **Twitter:** [@your\_javaguy](https://x.com/your_javaguy)
-- **Substack:** [yourjavaguy](https://substack.com/@yourjavaguy)
+[MIT License](LICENSE)

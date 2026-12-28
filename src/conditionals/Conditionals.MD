@@ -1,4 +1,4 @@
-# Session 3: Control Flow – Conditional Statements
+# Control Flow – Conditional Statements
 
 ## Table of Contents
 1. [Introduction to Control Flow](#introduction-to-control-flow)
